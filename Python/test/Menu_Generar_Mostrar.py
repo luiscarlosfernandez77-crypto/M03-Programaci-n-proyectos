@@ -21,6 +21,7 @@ while condicional:
         eleccion=int(input("Opcion: "))
         if eleccion==2:
             print(cabecera+cuerpo)
+            print("Total gastos".ljust(40) + str(totalgasto)+"\n")
         elif eleccion==3:
             condicional=False
             print("Adios")
@@ -33,6 +34,7 @@ while condicional:
             pagador=input("Introduce el pagador: ")
         elif eleccion2 == 3:
             cantidad=float(input("Introduce el gasto en numeros: "))
+            totalgasto=totalgasto+cantidad
         elif eleccion2 == 4:
             participante=input("Introduce un particiante: ")
         elif eleccion2 == 5:
