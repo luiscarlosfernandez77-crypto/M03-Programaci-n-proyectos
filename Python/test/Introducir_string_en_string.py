@@ -1,7 +1,7 @@
 # Tenemos que introducir un string en una situacion definida
 
 nombres="calbert,miguel,oscar"
-nombre="nomar"
+nombre="barbara"
 variable=0
 continuar=True
 totalnombre=len(nombres)
